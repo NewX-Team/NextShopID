@@ -230,7 +230,7 @@ export default function PenjualPage() {
                   setSellerProfile({
                     ...sellerProfile,
                     balance: newBalance,
-                  }); 
+                  });  
                 }
               }}
             />
